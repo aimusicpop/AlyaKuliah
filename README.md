@@ -1,6 +1,6 @@
 # Alya Kuliah
 
-[Baca cerita lengkap per seri](story/README.md)
+[Baca cerita lengkap per seri](story/README.md) · [Panduan agen AI](agent/START_HERE.md)
 
 Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa Indonesia dan Jawa Timuran.
 
