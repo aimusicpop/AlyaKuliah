@@ -7,9 +7,9 @@ Naskah serial dalam bahasa Indonesia dan Jawa Arekan. Nomor produksi tidak selal
 - [Aku Pengen Kuliah Karo Bestie, Ayah Pengen Aku Iso Kuliah](001_seri_awal_story_20122026.md)
 - [Lho… Kok Kowe?!](002_scene13_story_20122026.md)
 - [Cilok Disik, Rek!](003_scene14_v2_story_20122026.md)
-- [Scene 21 — Ayo, ke PMB Disik! (draf)](021_scene21_story_20122026.md)
+- [Scene 21 — Ayo, ke PMB Disik! (draf lengkap; visual ditahan)](021_scene21_story_20122026.md)
 
-Scene 21 melanjutkan langsung detik terakhir Scene 14. Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
+Scene 21 melanjutkan langsung detik terakhir Scene 14 dan berakhir pada pengenalan profil FSTI. Kak Lia diperkenalkan; visual dan VO belum diproduksi. Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
 
 ## Pengembangan sementara
 

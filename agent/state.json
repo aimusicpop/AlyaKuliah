@@ -1,8 +1,8 @@
 {
   "project": "Alya Kuliah Universe",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "visibility": "public",
-  "source_revision": "4644811eeab0f1c55822a28b853387c80d0167e0",
+  "source_revision": "d76695792fcb1c748887e27be1247128ceecde3a",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -25,7 +25,7 @@
     "22b",
     "22c"
   ],
-  "last_draft": "Scene 21: Ayah nyelimur dan mengarahkan kedua gadis menuju PMB; belum ditutup.",
+  "last_draft": "Scene 21 draf lengkap: Ayah mengelak; Amelia menyambut di PMB, Alya bertanya beda prodi, profil FSTI menutup episode. Visual ditahan; VO belum diproduksi.",
   "release_status": "unverified",
   "disclosure_policy": "Tidak ada flashback atau pengungkapan rahasia tanpa izin terpisah kreator; berikan petunjuk kecil secara bertahap.",
   "private_archive_included": false,
@@ -43,5 +43,12 @@
     "story/022c_scene22c_story_20122026.md"
   ],
   "landscape_plan": "scene14/alya-landscape/027_scene14_alya_landscape_progres_20122026.md",
-  "continuity_update": "story/023_scene21_22abc_kontinuitas_20122026.md"
+  "continuity_update": "story/023_scene21_22abc_kontinuitas_20122026.md",
+  "scene21_visual_status": "held_pending_reference_review",
+  "scene21_new_character": {
+    "name": "Amelia (Kak Lia)",
+    "role": "Petugas PMB",
+    "visual_design": "not established",
+    "voice_design": "draft"
+  }
 }
