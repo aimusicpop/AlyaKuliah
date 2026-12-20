@@ -1,0 +1,8 @@
+# Alya Kuliah — Urutan baca
+
+Naskah baca serial dalam bahasa Indonesia dan Jawa Arekan. Seri awal diadaptasi dari versi sinematik. Scene 13 dan 14 mengikuti dialog storyboard dengan petunjuk adegan serta reaksi tambahan. Epilog disimpan untuk episode terpisah.
+
+- [Aku Pengen Kuliah Karo Bestie, Ayah Pengen Aku Iso Kuliah](001_seri_awal_story_20122026.md)
+- [Lho… Kok Kowe?!](002_scene13_story_20122026.md)
+- [Cilok Disik, Rek!](003_scene14_v2_story_20122026.md)
+- [Alya dan Rima • Janji Mas Cilok](004_epilog_wisuda_story_20122026.md)
