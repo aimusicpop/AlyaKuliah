@@ -17,6 +17,13 @@ Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa 
 | [Referensi](referensi) | Foto kampus |
 | [Naskah](naskah) | Dialog dan arahan produksi per adegan |
 
+## Pembaruan produksi dan kontinuitas
+
+- [Scene 21](story/021_scene21_story_20122026.md) adalah kelanjutan langsung Scene 14, tanpa lompatan waktu.
+- [Scene 22a–22c](story/README.md#pengembangan-sementara) adalah konsep sementara; Scene 15–20 ditahan dari urutan tayang.
+- [Scene 14 POV Alya — rencana landscape 16:9](scene14/alya-landscape/027_scene14_alya_landscape_progres_20122026.md) memiliki target 97 shot, sekitar 05:42. Ini rencana produksi, bukan konfirmasi bahwa gambar atau video final telah selesai.
+- [Catatan kontinuitas](story/023_scene21_22abc_kontinuitas_20122026.md) dan [status agen](agent/state.json) memuat arahan terbaru.
+
 ## Memulihkan file besar
 
 Unduh seluruh repo dan ekstrak ZIP GitHub atau lakukan git clone. Dari direktori utama, jalankan `python gabung.py` (Windows juga bisa memakai `py gabung.py`). Gunakan Python 3.8 atau lebih baru. Skrip memeriksa SHA-256 setiap bagian dan hasil akhir dengan [manifest](manifest.json). Tidak perlu paket tambahan. File yang sudah ada dan berbeda tidak ditimpa.

@@ -2,13 +2,12 @@
   "project": "Alya Kuliah Universe",
   "as_of": "2026-12-20",
   "visibility": "public",
-  "source_revision": "7d2a2d3cdf996140490f250fbfb90fcf00d9bf85",
+  "source_revision": "4644811eeab0f1c55822a28b853387c80d0167e0",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
     "story/003_scene14_v2_story_20122026.md",
-    "story/010_alya_episode15_20122026.md",
-    "story/005_flashback_1998_story_20122026.md"
+    "story/021_scene21_story_20122026.md"
   ],
   "character_timelines": [
     "story/timeline/015_timeline_alya_20122026.md",
@@ -21,14 +20,28 @@
     "story/timeline/022_timeline_pemilik_warung_20122026.md"
   ],
   "draft_episodes": [
+    21,
+    "22a",
+    "22b",
+    "22c"
+  ],
+  "last_draft": "Scene 21: Ayah nyelimur dan mengarahkan kedua gadis menuju PMB; belum ditutup.",
+  "release_status": "unverified",
+  "disclosure_policy": "Tidak ada flashback atau pengungkapan rahasia tanpa izin terpisah kreator; berikan petunjuk kecil secara bertahap.",
+  "private_archive_included": false,
+  "held_scene_ids": [
     15,
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
-  "last_draft": "Rima meminta masuk PMB sendiri.",
-  "release_status": "unverified",
-  "disclosure_policy": "Setiap rahasia membutuhkan izin terpisah dari kreator.",
-  "private_archive_included": false
+  "draft_placeholders": [
+    "story/022a_scene22a_story_20122026.md",
+    "story/022b_scene22b_story_20122026.md",
+    "story/022c_scene22c_story_20122026.md"
+  ],
+  "landscape_plan": "scene14/alya-landscape/027_scene14_alya_landscape_progres_20122026.md",
+  "continuity_update": "story/023_scene21_22abc_kontinuitas_20122026.md"
 }

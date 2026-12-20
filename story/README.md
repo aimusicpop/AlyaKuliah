@@ -1,13 +1,24 @@
-# Alya Kuliah — Urutan baca
+# Alya Kuliah — Urutan baca dan produksi
 
-Naskah baca serial dalam bahasa Indonesia dan Jawa Arekan. Seri awal diadaptasi dari versi sinematik. Scene 13 dan 14 mengikuti dialog storyboard dengan petunjuk adegan serta reaksi tambahan. Epilog disimpan untuk episode terpisah.
+Naskah serial dalam bahasa Indonesia dan Jawa Arekan. Nomor produksi tidak selalu sama dengan urutan penayangan.
+
+## Alur utama
 
 - [Aku Pengen Kuliah Karo Bestie, Ayah Pengen Aku Iso Kuliah](001_seri_awal_story_20122026.md)
 - [Lho… Kok Kowe?!](002_scene13_story_20122026.md)
 - [Cilok Disik, Rek!](003_scene14_v2_story_20122026.md)
-- [Episode 15 • Kok Ayah Kenal Mamamu?! (draf)](010_alya_episode15_20122026.md)
-- [Episode 16–19 • Sing Durung Mulih — Reformasi 1998](005_flashback_1998_story_20122026.md)
-- [Alya dan Rima • Janji Mas Cilok](004_epilog_wisuda_story_20122026.md)
+- [Scene 21 — Ayo, ke PMB Disik! (draf)](021_scene21_story_20122026.md)
+
+Scene 21 melanjutkan langsung detik terakhir Scene 14. Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
+
+## Pengembangan sementara
+
+- [22a — Ayah, Kok Baru Cerita?](022a_scene22a_story_20122026.md)
+- [22b — Rima, Awakmu Wis Ngerti?](022b_scene22b_story_20122026.md)
+- [22c — Kampus yang Menyatukan Kita](022c_scene22c_story_20122026.md)
+
+[Catatan kontinuitas terbaru](023_scene21_22abc_kontinuitas_20122026.md). Semua pengungkapan misteri memerlukan izin kreator.
+
 ## Panduan karakter
 
-[Timeline delapan karakter](timeline/README.md) mengikuti alur masing-masing tokoh hingga draf Episode 19.
+[Timeline delapan karakter](timeline/README.md) merupakan arsip pengembangan sebelumnya; ikuti urutan penayangan terbaru di atas dan jangan menganggap informasi dalam draf telah diketahui penonton.
