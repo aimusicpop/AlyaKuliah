@@ -4,7 +4,7 @@
 
 Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa Indonesia dan Jawa Timuran.
 
-**Akses cepat** · [Cerita](story/README.md) · [Storyboard 76 shot](scene14/v2/004_scene14_v2_images_19122026.md) · [Klip tanpa audio](awal/klip) · [Inventaris](inventaris.csv) · [Panduan arsip](ASET.md)
+**Akses cepat** · [Cerita](story/README.md) · [Dashboard Scene 14](scene14/dashboard/) · [Storyboard 76 shot](scene14/v2/004_scene14_v2_images_19122026.md) · [Klip tanpa audio](awal/klip) · [Inventaris](inventaris.csv) · [Panduan arsip](ASET.md)
 
 | Folder | Isi |
 |---|---|
