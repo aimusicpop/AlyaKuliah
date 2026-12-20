@@ -1,0 +1,7 @@
+00:00 – 00:10 Langkah ringan
+Alya · Lan dino iku… Aku mlaku bareng Ayah. Rasane… lega banget, Rek. Koyok kabeh sing tak pikirno sakdurunge… pelan-pelan ilang.
+SFX • Daun, dua pasang langkah, piano lembut.
+
+P01 Vertical 9:16. Animate only the visible characters. Match the reference flat 2D block avatars, navy outlines, warm Malang morning, red roof and lavender Alya, pink Rima, tan Dad. Maintain faces, hair and bags. No added lettering, extra limbs, 3D or borders. No generated speech. 5 seconds. Track behind father and daughter walking under the arch. Backpacks sway gently, slow to a stop.
+
+P02 Vertical 9:16. Animate only the visible characters. Match the reference flat 2D block avatars, navy outlines, warm Malang morning, red roof and lavender Alya, pink Rima, tan Dad. Maintain faces, hair and bags. No added lettering, extra limbs, 3D or borders. No generated speech. 5 seconds. Cut closer. Alya looks up, breathes out and smiles. Dad smiles back. Keep lips still for narration.

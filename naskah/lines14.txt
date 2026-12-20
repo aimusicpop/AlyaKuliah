@@ -1,0 +1,76 @@
+1 R Lyaaa! Ayo cepetan, Rek! Selak entek!|Track their sprint sideways|Sepatu
+2 A Heh, Rima! Aku durung mari ngomong, lho!|Snap to Alya protesting|Desir tas
+3 R Iki lho, Mas Cilok sing viral iku!|Crane over the queue|Antrean
+4 R Sing nang TikTok karo Instagram iku, Rek!|Follow the steaming ladle|Air mendidih
+5 R Jenenge… Cilok Widya Gama! <giggle> Enak kok!|Follow her pointing hand|Denting
+6 A <sigh> Astaghfirullah, Rim… Tak kiro ono opo.|Hold her deadpan stare|Angin
+7 A Jebule… <short pause> CILOK?!|Punch in on the last word|Ketuk bas
+8 Y <sigh> Bapakmu iki wes gak umur pitulas tahun maneh, Nduk.|Tilt down as Dad bends|Langkah berat
+9 R Sepurane, Om. Sekalian cilok, nggih?|Brief imagined serving insert|Sendok
+10 Y Yo wes… tapi gak pedes, yo.|Dad nods and smiles|Daun
+11 A Awakmu teko kene kate daftar opo tuku cilok, seh?|Pan between the friends|Kerumunan
+12 R Lha… emang gak oleh loro-lorone? <giggle>|Hold on her sly smile|Petik pendek
+13 A Saiki jawab, Rim. Sakjane nyapo nang kene?|Push toward Alya|Tas bergeser
+o1 A Antreane sek dowo. Aku ngrungokno, kok.|Widen to show the line|Langkah
+14 R <sigh> Aku bingung kate ngomong awakmu, Lya.|Tilt to her fingers|Gesek tali
+15 R Kampus sing wingi iku… biayane abot, Rek.|Slow push to Rima|Angin
+16 R Kos, mangan… adikku yo mlebu SMA.|Cut to Alya listening|Burung jauh
+o4 R Aku isin. Aku sing ngajak, kok gak iso budhal?|Hold the awkward silence|Daun
+17 M Monggo, Mbake! Pinten? Mbak sing hoodie pink!|Vendor waves them over|Ketuk panci
+18 R <gasp> Eh! Lek! Tumbas cilok, Lek!|Rima jolts upright|Sendok
+19 M Lha nggih, Mbak. Mosok kulo sadean ban motor?|Lock on one raised brow|Jeda
+20 A <laugh> Rasakno, Rim!|Pan to Alya laughing|Desir
+21 R Tigang bungkus. Loro pedes, siji mboten pedes.|Count three fingers|Plastik
+22 R Sing pedes sampek lali biaya kuliah, Lek!|Macro sauce drizzle|Saus
+23 M <laugh> Waduh, lek iku sambelku gak kuat!|Vendor scratches his head|Panci
+24 R Mama ngajak aku cek Beasiswa Unggul Mulia…|Lean in conspiratorially|Antrean
+25 R Jalur Tahfiz, KIP Kuliah pisan. Aku pengin Bisnis Digital!|Rima gestures brightly|Tas
+26 A <giggle> Gorengane durung mateng, kontene wes siap!|Cut to Alya teasing|Denting
+o6 M Lek ngono, cilokku tulung diviralno pisan, Mbak!|Count the three bags|Plastik
+27 M Eh, mau ke mana to, Mbak e?|Vendor leans forward|Meja
+28 R Aanuu… takon-takon nang kono, Mas. Kantor PMB.|Follow her finger|Angin
+o7 M Oalah, mau daftar toh?|Reverse to the counter|Antrean
+29 R Takon sik. Sampeyan wis piro tahun ndik sini, Mas?|Pause as he recalls|Angin
+30 M Alhamdulillah, sepuluh tahunan. Akeh sing wes wisuda.|Memory of a graduate waving|Toga
+31 M Mugo-mugo cocok. Miliho sak penake, Mbak.|Follow payment to his hand|Uang
+32 M Tak enteni sampek wisuda, yo, Mbak!|Pull back as he waves|Langkah
+33 R Matur nuwun, Mas! Ayo, Alya! Monggo, Om!|Track toward the bench|Paving
+34 R Ciloke dipangan disik, yo. Mosok mlebu PMB nggowo iki?|Rima blows on hot food|Plastik
+o9 A Engko petugase mbok tawani cilok!|Hold on shared laughter|Tusuk kayu
+35 R Networking, Beb! <giggle> Saiki gantian. Kok teko karo Ayah?|Turn her joke into a question|Daun
+36 A Panjang ceritane, Rim…|Rack focus to Dad|Burung
+37 A Wingi aku mari padu karo Ayah.|Push to downcast eyes|Angin
+38 A Aku mbengok… sampek mbanting lawang.|Flashback, door shuts|Pintu
+39 A Ayah mung meneng.|Hold on the brochure|Jam
+40 R <gasp> Lho, Lya… gara-gara kuliah?|Cut back to the bench|Daun
+41 A Aku wedi, Rim. Lek gak duwe konco, piye?|Follow the trembling sleeve|Kain
+42 A Saben aku gak duwe duit mangan, ono awakmu.|Warm school lunch memory|Kantin
+43 R Utangmu nang kantin sek tak catet, lho!|Count playfully|Ketuk jari
+44 A <giggle> Iyo… Aku mung wedi miwiti kabeh dewean.|Let the smile fade|Angin
+45 A Selama ono awakmu, tak pikir aku bakal apik-apik ae.|Wide, leaves sway|Daun
+46 R Lek aku gak nang kono, awakmu sek pengin kuliah nang kono?|Slow push on Rima|Hening
+47 A <short pause> Gak ngerti… Kayake enggak.|Drop her gaze|Napas
+48 R Sepatu ae beda ukuran. Mosok masa depan kudu podo?|Tilt to their shoes|Sepatu
+o11 R Aku pengin awakmu berkembang, senajan gak bareng aku.|Close on their hands|Kain
+o10 A Rim… wingi bengi aku nemu bukune Ayah.|Hold on the tear|Angin
+o12 A Ayah keturon nang meja makan.|Dissolve into lamplight|Jam
+49 A Buku ijo. Isine rencana kuliahku.|Drift toward the cover|Kertas
+50 A Biaya, laptop, tabungan… Kurang. Usahakan lagi.|Slide toward the coins|Koin
+51 A Jangan paksa Alya. Biarkan dia memilih sendiri.|Follow the falling tear|Hening
+52 A Tugas kita memastikan dia punya pilihan.|Hold the embrace|Kain
+53 R Dadi, awakmu teko mergo Ayah?|Return to daylight|Burung
+54 A Awale iyo. Saiki aku pengin ngerti dewe.|Tilt from brochure to eyes|Brosur
+55 A Informatika karo Sistem dan Teknologi Informasi, bedane opo?|Imagine Alya coding|Keyboard
+56 A Aku pengin nggawe sistem stok gawe dagangane Ibu.|Imagine handing Mom a box|Kardus
+57 R Aku sing ngurus pemasaran digitale, Lya!|Push toward shop icon|Ponsel
+58 R Kolaborasi, Beb!|Meet hands on beat|Tos
+o13 A Durung daftar ae wes ngajak bisnis!|Catch her relieved smile|Daun
+59 A Aku pengin takon biaya lan beasiswa disik, Rim.|Pan to campus|Langkah
+60 R Beda jurusan, beda kampus pisan… tetep bestie, yo?|Hand over heart|Angin
+o14 A Deal! Tapi lek iso sak fakultas…|Close on pinky promise|Kain
+61 R Aku nangis iki… CILOKE PUEDES POL, REK!|Rima fans her mouth|Plastik
+62 A <laugh> Rimaaa! Rusak suasanane!|Cut to Alya laughing|Bangku
+o15 Y Iki lho. Wis perkiraan Ayah.|Reveal both bottles|Tutup botol
+63 A Sakdurunge aku ngomong ngelak, Ayah wes nyiapno banyune.|Focus on the handoff|Botol
+o16 Y Ayo nang PMB. Mamane Rima nitip takon beasiswa.|Freeze on both reactions|Musik putus
+64 Y Eee… <short pause> kecoplosan.|Scratch head, cut to black|Hening

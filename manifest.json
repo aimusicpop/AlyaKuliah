@@ -1,0 +1,92 @@
+{
+  "awal/Alya_Sinkron.mp4": [
+    "33ae6298566df78f53f3425c59cd10beb003eb92976621892b8c476f19d1f81d",
+    [
+      [
+        "awal/Alya_Sinkron.mp4.part01",
+        "f9826453317fc747a5bfc9761b397027dd8f630946939ae68e711d3c5a3ba4a4"
+      ],
+      [
+        "awal/Alya_Sinkron.mp4.part02",
+        "8b97862a2307f02a569fcb5b2cd63ddeebdef9d5a05a011f2f6e83c8c6529d6c"
+      ]
+    ]
+  ],
+  "scene13/Scene13.pdf": [
+    "3608215d3cd77dc0574921ee8519e936b0321d0c6049837656a112ea678ce16e",
+    [
+      [
+        "scene13/Scene13.pdf.part01",
+        "d36cef31f954ea8c5d44148be85a2c3a5733b1b860cf5872adeb4136abca4dbd"
+      ],
+      [
+        "scene13/Scene13.pdf.part02",
+        "82c275a9c469f47317f852b0f660aa1a17e8cfe6f06f762ae9c2e9aced8ba2f1"
+      ],
+      [
+        "scene13/Scene13.pdf.part03",
+        "e13cc22fefbb0a45dc98323f9c9e96854fc1652a55e4984eca7725f10af17562"
+      ]
+    ]
+  ],
+  "scene13/Scene13.html": [
+    "cb158965bcbcad4def448dfbce7915cdd6378e7a934359942eaf04b129bf3b0b",
+    [
+      [
+        "scene13/Scene13.html.part01",
+        "2d6030582241e2cc5551d0a484ee254a01a4028e7aee5f012b877cc5cd425615"
+      ],
+      [
+        "scene13/Scene13.html.part02",
+        "7d5197a711df98f9fd9ae7d8422d3ee656dc4e3a3f6e7f91b96dc7194b73657f"
+      ]
+    ]
+  ],
+  "scene14/v2/Scene14_v2.pdf": [
+    "28967d901c4549ced746724faa426baaffa1046fccada8d8431fef24167c29eb",
+    [
+      [
+        "scene14/v2/Scene14_v2.pdf.part01",
+        "2fd58a2bbc1d296ac2dc853635c1f576a3188d6fe4c51990ed1ca950d9636404"
+      ],
+      [
+        "scene14/v2/Scene14_v2.pdf.part02",
+        "6bdf98ddf35efcfb1430582e8090e5007396680b525af0b66b7d1157c52e1fac"
+      ]
+    ]
+  ],
+  "scene13/arsip/Scene13_awal.pdf": [
+    "028412233f5944e502051b8676052eee145a09839c1a6d175a5c4d96596e6df6",
+    [
+      [
+        "scene13/arsip/Scene13_awal.pdf.part01",
+        "4d611b488713e8f17351d36016be410b899358f2d6d7f8f290094236862b358d"
+      ],
+      [
+        "scene13/arsip/Scene13_awal.pdf.part02",
+        "bcfb88bf8ab0c59b0429ab624eedd4ef541c740698fe71a1292c2370d299989e"
+      ],
+      [
+        "scene13/arsip/Scene13_awal.pdf.part03",
+        "cbfcf6ecb08df9c4b30648eb2afc724a7841ff894d9cf2ee3e530bc4638fbb99"
+      ]
+    ]
+  ],
+  "scene13/arsip/Scene13_dialog.pdf": [
+    "551f38fb0292814a497fec2d84237def631d19d104af9aa611f7b6cb54894391",
+    [
+      [
+        "scene13/arsip/Scene13_dialog.pdf.part01",
+        "d36cef31f954ea8c5d44148be85a2c3a5733b1b860cf5872adeb4136abca4dbd"
+      ],
+      [
+        "scene13/arsip/Scene13_dialog.pdf.part02",
+        "82c275a9c469f47317f852b0f660aa1a17e8cfe6f06f762ae9c2e9aced8ba2f1"
+      ],
+      [
+        "scene13/arsip/Scene13_dialog.pdf.part03",
+        "2e15c3979483722adadf2e8e996535df64e248ff8bf7f36f700fa99e2f6fc181"
+      ]
+    ]
+  ]
+}
