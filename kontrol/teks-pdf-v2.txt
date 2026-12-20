@@ -1,0 +1,524 @@
+ALYA       /    14       •    CILOK DISIK, REK!                                                                   VERSI 02   /   05:20
+
+
+Cilok disik, Rek!
+76 SHOT              /       60 × 4 DETIK    +    16 × 5 DETIK
+
+
+
+
+Alya / Medhok Malang, lembut. Dari protes spontan ke suara rapuh, lalu mantap saat bicara soal pilihan sendiri.
+
+Rima / Arekan cerah, cepat. Perlambat saat membahas biaya. Sapa Ayah dan penjual dengan sopan.
+
+Ayah / Bariton hangat. Lontarkan candaan dengan tenang. Di akhir, tahan napas sebelum mengaku keceplosan.
+
+Mas Cilok / Suara lantang di antrean. Humor datar, lalu lembut saat mendoakan kedua sahabat.
+
+
+GEMINI TTS / Salin dialog beserta tag vokal saja. Durasi mengikuti rancangan, belum disinkronkan dengan VO. Dialog diringkas. Shot 09 adalah bayangan Rima.
+Adegan wisuda di shot 34 merupakan kenangan Mas Cilok tentang pelanggan lain.
+
+
+PROMPT UTAMA / Vertical 9:16. Extend scenery above and below the reference. Flat 2D block avatars. Preserve outfits, facial features and light. Remove comic
+marks. No captions, hard text, logos, subtitles or generated speech. Add the camera cue for each shot.
+
+
+
+
+FSTI   /       STORYBOARD + AUDIO                    GEMINI 3.8 FLASH TTS                 9:16   •   WAKTU RANCANGAN                                           01
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                    V2   /   01 – 04   /   76 SHOT
+
+
+Selak entek!
+01     00:00 – 00:04      /    4 dtk          02   00:04 – 00:08        /   4 dtk               03   00:08 – 00:12     /   4 dtk              04   00:12 – 00:16     /    4 dtk
+
+
+
+
+RIMA                                          ALYA                                              RIMA                                          RIMA
+Lyaaa! Ayo cepetan, Rek! Selak                Heh, Rima! Aku durung mari                        Iki lho, Mas Cilok sing viral iku!            Sing nang TikTok karo Instagram
+entek!                                        ngomong, lho!                                                                                   iku, Rek!
+
+
+
+
+Track their sprint sideways                   Snap to Alya protesting                           Crane over the queue                          Follow the steaming ladle
+
+
+
+
+SFX / Sepatu                                  SFX / Desir tas                                   SFX / Antrean                                 SFX / Air mendidih
+
+MUSIK 25–30% • Pizzicato               /   SFX 40–50%      /   VO utama             /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                           9:16   •   WAKTU RANCANGAN                                                 02
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                 V2   /   05 – 08   /   76 SHOT
+
+
+Jebule cilok?
+05     00:16 – 00:20      /    4 dtk            06   00:20 – 00:24       /   4 dtk          07   00:24 – 00:28     /    4 dtk              08   00:28 – 00:33    /   5 dtk
+
+
+
+
+RIMA                                            ALYA                                        ALYA                                           AYAH
+Jenenge… Cilok Widya Gama!                      <sigh> Astaghfirullah, Rim… Tak             Jebule… <short pause> CILOK?!                  <sigh> Bapakmu iki wes gak umur
+<giggle> Enak kok!                              kiro ono opo.                                                                              pitulas tahun maneh, Nduk.
+
+
+
+
+Follow her pointing hand                        Hold her deadpan stare                      Punch in on the last word                      Tilt down as Dad bends
+
+
+
+
+SFX / Denting                                   SFX / Angin                                 SFX / Ketuk bas                                SFX / Langkah berat
+
+MUSIK 25–30% • Orkestra komedi              /     SFX 40–50%         /       VO utama   /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                       GEMINI 3.8 FLASH TTS                       9:16   •   WAKTU RANCANGAN                                               03
+ALYA        /    14   •       CILOK DISIK, REK!                                                                           V2   /   09 – 12    /   76 SHOT
+
+
+Loro-lorone
+09     00:33 – 00:37      /    4 dtk          10   00:37 – 00:41    /   4 dtk           11   00:41 – 00:46    /   5 dtk              12   00:46 – 00:50      /   4 dtk
+
+
+
+
+RIMA                                          AYAH                                      ALYA                                         RIMA
+Sepurane, Om. Sekalian cilok,                 Yo wes… tapi gak pedes, yo.               Awakmu teko kene kate daftar opo             Lha… emang gak oleh loro-lorone?
+nggih?                                                                                  tuku cilok, seh?                             <giggle>
+
+
+
+
+Brief imagined serving insert                 Dad nods and smiles                       Pan between the friends                      Hold on her sly smile
+
+
+
+
+SFX / Sendok                                  SFX / Daun                                SFX / Kerumunan                              SFX / Petik pendek
+
+MUSIK 25–30% • Gitar akustik             /   SFX 40–50%      /      VO utama    /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                     GEMINI 3.8 FLASH TTS                     9:16   •   WAKTU RANCANGAN                                               04
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                 V2   /   13 – 16   /   76 SHOT
+
+
+Sakjane, Rim…
+13     00:50 – 00:54      /    4 dtk          14   00:54 – 00:58       /   4 dtk           15    00:58 – 01:02      /   4 dtk              16   01:02 – 01:06    /   4 dtk
+
+
+
+
+ALYA                                          ALYA                                         RIMA                                            RIMA
+Saiki jawab, Rim. Sakjane nyapo               Antreane sek dowo. Aku                       <sigh> Aku bingung kate ngomong                 Kampus sing wingi iku… biayane
+nang kene?                                    ngrungokno, kok.                             awakmu, Lya.                                    abot, Rek.
+
+
+
+
+Push toward Alya                              Widen to show the line                       Tilt to her fingers                             Slow push to Rima
+
+
+
+
+SFX / Tas bergeser                            SFX / Langkah                                SFX / Gesek tali                                SFX / Angin
+
+MUSIK 25–30% • Gitar mereda              /   SFX 40–50%       /    VO utama        /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                        9:16    •    WAKTU RANCANGAN                                             05
+ALYA        /    14     •       CILOK DISIK, REK!                                                                                 V2   /   17 – 20    /   76 SHOT
+
+
+Giliran Rima
+17     01:06 – 01:10        /    4 dtk           18   01:10 – 01:14    /    4 dtk               19   01:14 – 01:18    /   4 dtk              20   01:18 – 01:22     /   4 dtk
+
+
+
+
+RIMA                                             RIMA                                           MAS CILOK                                    RIMA
+Kos, mangan… adikku yo mlebu                     Aku isin. Aku sing ngajak, kok gak             Monggo, Mbake! Pinten? Mbak                  <gasp> Eh! Lek! Tumbas cilok, Lek!
+SMA.                                             iso budhal?                                    sing hoodie pink!
+
+
+
+
+Cut to Alya listening                            Hold the awkward silence                       Vendor waves them over                       Rima jolts upright
+
+
+
+
+SFX / Burung jauh                                SFX / Daun                                     SFX / Ketuk panci                            SFX / Sendok
+
+MUSIK 25–30% • Marimba                   /   SFX 40–50%      /   VO utama           /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                         GEMINI 3.8 FLASH TTS                         9:16   •   WAKTU RANCANGAN                                              06
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                V2   /   21 – 24   /   76 SHOT
+
+
+Lali biaya kuliah
+21     01:22 – 01:26      /    4 dtk          22   01:26 – 01:30     /   4 dtk              23    01:30 – 01:34    /   4 dtk              24   01:34 – 01:38    /   4 dtk
+
+
+
+
+MAS CILOK                                     ALYA                                          RIMA                                          RIMA
+Lha nggih, Mbak. Mosok kulo                   <laugh> Rasakno, Rim!                         Tigang bungkus. Loro pedes, siji              Sing pedes sampek lali biaya
+sadean ban motor?                                                                           mboten pedes.                                 kuliah, Lek!
+
+
+
+
+Lock on one raised brow                       Pan to Alya laughing                          Count three fingers                           Macro sauce drizzle
+
+
+
+
+SFX / Jeda                                    SFX / Desir                                   SFX / Plastik                                 SFX / Saus
+
+MUSIK 25–30% • Bas petik               /   SFX 40–50%      /   VO utama          /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                        9:16   •   WAKTU RANCANGAN                                              07
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                    V2   /   25 – 28    /   76 SHOT
+
+
+Bisnis Digital
+25     01:38 – 01:42      /    4 dtk          26   01:42 – 01:46         /   4 dtk            27   01:46 – 01:51       /   5 dtk              28   01:51 – 01:56     /   5 dtk
+
+
+
+
+MAS CILOK                                     RIMA                                            RIMA                                            ALYA
+<laugh> Waduh, lek iku sambelku               Mama ngajak aku cek Beasiswa                    Jalur Tahfiz, KIP Kuliah pisan. Aku             <giggle> Gorengane durung
+gak kuat!                                     Unggul Mulia…                                   pengin Bisnis Digital!                          mateng, kontene wes siap!
+
+
+
+
+Vendor scratches his head                     Lean in conspiratorially                        Rima gestures brightly                          Cut to Alya teasing
+
+
+
+
+SFX / Panci                                   SFX / Antrean                                   SFX / Tas                                       SFX / Denting
+
+MUSIK 25–30% • Gitar ringan             /   SFX 40–50%         /    VO utama         /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                       GEMINI 3.8 FLASH TTS                         9:16   •   WAKTU RANCANGAN                                                 08
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                 V2   /   29 – 32   /   76 SHOT
+
+
+Takon-takon sik
+29     01:56 – 02:00      /    4 dtk          30    02:00 – 02:04     /   4 dtk              31   02:04 – 02:08     /   4 dtk              32   02:08 – 02:12       /   4 dtk
+
+
+
+
+MAS CILOK                                     MAS CILOK                                      RIMA                                          MAS CILOK
+Lek ngono, cilokku tulung diviralno           Eh, mau ke mana to, Mbak e?                    Aanuu… takon-takon nang kono,                 Oalah, mau daftar toh?
+pisan, Mbak!                                                                                 Mas. Kantor PMB.
+
+
+
+
+Count the three bags                          Vendor leans forward                           Follow her finger                             Reverse to the counter
+
+
+
+
+SFX / Plastik                                 SFX / Meja                                     SFX / Angin                                   SFX / Antrean
+
+MUSIK 25–30% • Piano               /   SFX 40–50%      /      VO utama      /     Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                         GEMINI 3.8 FLASH TTS                      9:16   •    WAKTU RANCANGAN                                                09
+ALYA        /    14   •       CILOK DISIK, REK!                                                                          V2   /   33 – 36   /   76 SHOT
+
+
+Doa Mas Cilok
+33     02:12 – 02:17      /    5 dtk          34   02:17 – 02:22   /   5 dtk          35    02:22 – 02:26    /   4 dtk              36   02:26 – 02:30      /   4 dtk
+
+
+
+
+RIMA                                          MAS CILOK                               MAS CILOK                                     MAS CILOK
+Takon sik. Sampeyan wis piro                  Alhamdulillah, sepuluh tahunan.         Mugo-mugo cocok. Miliho sak                   Tak enteni sampek wisuda, yo,
+tahun ndik sini, Mas?                         Akeh sing wes wisuda.                   penake, Mbak.                                 Mbak!
+
+
+
+
+Pause as he recalls                           Memory of a graduate waving             Follow payment to his hand                    Pull back as he waves
+
+
+
+
+SFX / Angin                                   SFX / Toga                              SFX / Uang                                    SFX / Langkah
+
+MUSIK 25–30% • Piano hangat              /   SFX 40–50%       /    VO utama    /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                     GEMINI 3.8 FLASH TTS                   9:16   •   WAKTU RANCANGAN                                                10
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                V2   /   37 – 40    /   76 SHOT
+
+
+Saiki gantian
+37     02:30 – 02:34      /    4 dtk          38    02:34 – 02:39    /   5 dtk               39   02:39 – 02:43    /   4 dtk              40   02:43 – 02:48     /   5 dtk
+
+
+
+
+RIMA                                          RIMA                                           ALYA                                         RIMA
+Matur nuwun, Mas! Ayo, Alya!                  Ciloke dipangan disik, yo. Mosok               Engko petugase mbok tawani cilok!            Networking, Beb! <giggle> Saiki
+Monggo, Om!                                   mlebu PMB nggowo iki?                                                                       gantian. Kok teko karo Ayah?
+
+
+
+
+Track toward the bench                        Rima blows on hot food                         Hold on shared laughter                      Turn her joke into a question
+
+
+
+
+SFX / Paving                                  SFX / Plastik                                  SFX / Tusuk kayu                             SFX / Daun
+
+MUSIK 25–30% • Gitar               /   SFX 40–50%     /     VO utama      /      Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                        GEMINI 3.8 FLASH TTS                       9:16   •   WAKTU RANCANGAN                                              11
+ALYA        /    14   •       CILOK DISIK, REK!                                                                               V2   /   41 – 44   /   76 SHOT
+
+
+Lawang sing tak banting
+41     02:48 – 02:52      /    4 dtk          42   02:52 – 02:56      /   4 dtk           43    02:56 – 03:00     /   4 dtk              44   03:00 – 03:04     /   4 dtk
+
+
+
+
+ALYA                                          ALYA                                        ALYA                                           ALYA
+Panjang ceritane, Rim…                        Wingi aku mari padu karo Ayah.              Aku mbengok… sampek mbanting                   Ayah mung meneng.
+                                                                                          lawang.
+
+
+
+
+Rack focus to Dad                             Push to downcast eyes                       Flashback, door shuts                          Hold on the brochure
+
+
+
+
+SFX / Burung                                  SFX / Angin                                 SFX / Pintu                                    SFX / Jam
+
+MUSIK 25–30% • Piano minor              /   SFX 40–50%       /     VO utama       /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                     GEMINI 3.8 FLASH TTS                       9:16   •   WAKTU RANCANGAN                                                12
+ALYA        /    14   •       CILOK DISIK, REK!                                                                            V2   /   45 – 48    /   76 SHOT
+
+
+Kenangan kantin
+45     03:04 – 03:08      /    4 dtk          46   03:08 – 03:12     /   4 dtk          47    03:12 – 03:16    /   4 dtk              48   03:16 – 03:20     /   4 dtk
+
+
+
+
+RIMA                                          ALYA                                      ALYA                                          RIMA
+<gasp> Lho, Lya… gara-gara                    Aku wedi, Rim. Lek gak duwe               Saben aku gak duwe duit mangan,               Utangmu nang kantin sek tak catet,
+kuliah?                                       konco, piye?                              ono awakmu.                                   lho!
+
+
+
+
+Cut back to the bench                         Follow the trembling sleeve               Warm school lunch memory                      Count playfully
+
+
+
+
+SFX / Daun                                    SFX / Kain                                SFX / Kantin                                  SFX / Ketuk jari
+
+MUSIK 25–30% • Piano lembut              /   SFX 40–50%        /    VO utama     /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                    9:16   •   WAKTU RANCANGAN                                               13
+ALYA        /    14   •       CILOK DISIK, REK!                                                                              V2   /   49 – 52   /   76 SHOT
+
+
+Wedi dewean
+49     03:20 – 03:24      /    4 dtk            50   03:24 – 03:29   /   5 dtk             51   03:29 – 03:34    /   5 dtk              52   03:34 – 03:38    /   4 dtk
+
+
+
+
+ALYA                                            ALYA                                       RIMA                                         ALYA
+<giggle> Iyo… Aku mung wedi                     Selama ono awakmu, tak pikir aku           Lek aku gak nang kono, awakmu                <short pause> Gak ngerti… Kayake
+miwiti kabeh dewean.                            bakal apik-apik ae.                        sek pengin kuliah nang kono?                 enggak.
+
+
+
+
+Let the smile fade                              Wide, leaves sway                          Slow push on Rima                            Drop her gaze
+
+
+
+
+SFX / Angin                                     SFX / Daun                                 SFX / Hening                                 SFX / Napas
+
+MUSIK 25–30% • Hening                  /   SFX 40–50%     /   VO utama      /    Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                       GEMINI 3.8 FLASH TTS                     9:16   •   WAKTU RANCANGAN                                              14
+ALYA        /    14   •       CILOK DISIK, REK!                                                                               V2   /   53 – 56    /   76 SHOT
+
+
+Beda dalan
+53     03:38 – 03:43      /    5 dtk          54   03:43 – 03:48     /   5 dtk             55   03:48 – 03:52    /   4 dtk               56   03:52 – 03:56        /   4 dtk
+
+
+
+
+RIMA                                          RIMA                                         ALYA                                          ALYA
+Sepatu ae beda ukuran. Mosok                  Aku pengin awakmu berkembang,                Rim… wingi bengi aku nemu                     Ayah keturon nang meja makan.
+masa depan kudu podo?                         senajan gak bareng aku.                      bukune Ayah.
+
+
+
+
+Tilt to their shoes                           Close on their hands                         Hold on the tear                              Dissolve into lamplight
+
+
+
+
+SFX / Sepatu                                  SFX / Kain                                   SFX / Angin                                   SFX / Jam
+
+MUSIK 25–30% • Dawai tipis             /   SFX 40–50%       /    VO utama        /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                       9:16   •   WAKTU RANCANGAN                                                  15
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                    V2   /   57 – 60   /   76 SHOT
+
+
+Buku ijo
+57     03:56 – 04:00      /    4 dtk          58   04:00 – 04:04       /   4 dtk             59    04:04 – 04:08       /   4 dtk              60   04:08 – 04:12    /   4 dtk
+
+
+
+
+ALYA                                          ALYA                                           ALYA                                             ALYA
+Buku ijo. Isine rencana kuliahku.             Biaya, laptop, tabungan… Kurang.               Jangan paksa Alya. Biarkan dia                   Tugas kita memastikan dia punya
+                                              Usahakan lagi.                                 memilih sendiri.                                 pilihan.
+
+
+
+
+Drift toward the cover                        Slide toward the coins                         Follow the falling tear                          Hold the embrace
+
+
+
+
+SFX / Kertas                                  SFX / Koin                                     SFX / Hening                                     SFX / Kain
+
+MUSIK 25–30% • Piano lirih             /   SFX 40–50%       /    VO utama          /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                         9:16    •   WAKTU RANCANGAN                                                16
+ALYA        /    14   •       CILOK DISIK, REK!                                                                              V2   /   61 – 64   /   76 SHOT
+
+
+Pilihanku
+61     04:12 – 04:16      /    4 dtk          62   04:16 – 04:20     /     4 dtk           63   04:20 – 04:25    /   5 dtk              64   04:25 – 04:30    /   5 dtk
+
+
+
+
+RIMA                                          ALYA                                         ALYA                                         ALYA
+Dadi, awakmu teko mergo Ayah?                 Awale iyo. Saiki aku pengin ngerti           Informatika karo Sistem dan                  Aku pengin nggawe sistem stok
+                                              dewe.                                        Teknologi Informasi, bedane opo?             gawe dagangane Ibu.
+
+
+
+
+Return to daylight                            Tilt from brochure to eyes                   Imagine Alya coding                          Imagine handing Mom a box
+
+
+
+
+SFX / Burung                                  SFX / Brosur                                 SFX / Keyboard                               SFX / Kardus
+
+MUSIK 25–30% • Piano mayor               /   SFX 40–50%        /    VO utama       /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                       9:16   •   WAKTU RANCANGAN                                             17
+ALYA        /    14   •       CILOK DISIK, REK!                                                                            V2   /   65 – 68   /   76 SHOT
+
+
+Kolaborasi
+65     04:30 – 04:34      /    4 dtk          66   04:34 – 04:38    /   4 dtk           67   04:38 – 04:42     /   4 dtk              68   04:42 – 04:46    /   4 dtk
+
+
+
+
+RIMA                                          RIMA                                      ALYA                                          ALYA
+Aku sing ngurus pemasaran                     Kolaborasi, Beb!                          Durung daftar ae wes ngajak bisnis!           Aku pengin takon biaya lan
+digitale, Lya!                                                                                                                        beasiswa disik, Rim.
+
+
+
+
+Push toward shop icon                         Meet hands on beat                        Catch her relieved smile                      Pan to campus
+
+
+
+
+SFX / Ponsel                                  SFX / Tos                                 SFX / Daun                                    SFX / Langkah
+
+MUSIK 25–30% • Petikan gitar             /   SFX 40–50%      /     VO utama     /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                     GEMINI 3.8 FLASH TTS                     9:16   •   WAKTU RANCANGAN                                              18
+ALYA        /    14   •       CILOK DISIK, REK!                                                                             V2   /   69 – 72   /    76 SHOT
+
+
+Janji bestie
+69     04:46 – 04:51      /    5 dtk          70   04:51 – 04:55       /   4 dtk          71   04:55 – 04:59    /   4 dtk              72   04:59 – 05:03     /   4 dtk
+
+
+
+
+RIMA                                          ALYA                                        RIMA                                         ALYA
+Beda jurusan, beda kampus                     Deal! Tapi lek iso sak fakultas…            Aku nangis iki… CILOKE PUEDES                <laugh> Rimaaa! Rusak
+pisan… tetep bestie, yo?                                                                  POL, REK!                                    suasanane!
+
+
+
+
+Hand over heart                               Close on pinky promise                      Rima fans her mouth                          Cut to Alya laughing
+
+
+
+
+SFX / Angin                                   SFX / Kain                                  SFX / Plastik                                SFX / Bangku
+
+MUSIK 25–30% • Gitar lalu jeda            /   SFX 40–50%       /       VO utama    /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                      GEMINI 3.8 FLASH TTS                     9:16   •   WAKTU RANCANGAN                                               19
+ALYA        /    14   •       CILOK DISIK, REK!                                                                                V2    /   73 – 76    /   76 SHOT
+
+
+Kecoplosan
+73     05:03 – 05:07      /    4 dtk            74   05:07 – 05:12       /   5 dtk          75   05:12 – 05:16     /   4 dtk               76   05:16 – 05:20     /     4 dtk
+
+
+
+
+AYAH                                            ALYA                                        AYAH                                           AYAH
+Iki lho. Wis perkiraan Ayah.                    Sakdurunge aku ngomong ngelak,              Ayo nang PMB. Mamane Rima nitip                Eee… <short pause> kecoplosan.
+                                                Ayah wes nyiapno banyune.                   takon beasiswa.
+
+
+
+
+Reveal both bottles                             Focus on the handoff                        Freeze on both reactions                       Scratch head, cut to black
+
+
+
+
+SFX / Tutup botol                               SFX / Botol                                 SFX / Musik putus                              SFX / Hening
+
+MUSIK 25–30% • Piano lalu putus             /     SFX 40–50%         /       VO utama   /   Tanpa caption, subtitle, dan hard text
+
+FSTI    /       STORYBOARD + AUDIO                        GEMINI 3.8 FLASH TTS                      9:16   •   WAKTU RANCANGAN                                                  20
+

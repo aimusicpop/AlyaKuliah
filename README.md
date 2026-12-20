@@ -4,6 +4,8 @@
 
 Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa Indonesia dan Jawa Timuran.
 
+**Akses cepat** · [Cerita](story/README.md) · [Storyboard 76 shot](scene14/v2/004_scene14_v2_images_19122026.md) · [Klip tanpa audio](awal/klip) · [Inventaris](inventaris.csv) · [Panduan arsip](ASET.md)
+
 | Folder | Isi |
 |---|---|
 | [Karakter](karakter) | Alya, Rima, Ayah dan Mas Cilok, masing-masing 12 panel |
@@ -21,8 +23,15 @@ Unduh seluruh repo dan ekstrak ZIP GitHub atau lakukan git clone. Dari direktori
 
 Hasilnya adalah video `awal/Alya_Sinkron.mp4`, PDF dan HTML Scene 13, dua revisi PDF sebelumnya, serta `scene14/v2/Scene14_v2.pdf`. Bagian .part tidak dapat diputar sendiri.
 
-## Panel dan prompt
+## Aset siap pakai
 
-Paket ZIP per adegan menyimpan gambar individual. Ekstrak [paket Scene 14 V2](scene14/v2/Scene14_v2_19122026.zip) ke folder tersendiri, lalu buka Markdown di dalamnya agar tautan relatif ke folder images berfungsi. Gunakan cara serupa untuk [Scene 13](scene13/Scene13.zip) dan [Scene 14](scene14/Produksi14.zip).
+- [Scene 14 V2](scene14/v2) memuat delapan dokumen produksi, 76 PNG per shot dan empat lembar storyboard. Nomor shot menghubungkan [dialog](scene14/v2/001_scene14_v2_dialog_19122026.md), [TTS](scene14/v2/002_scene14_v2_tts_19122026.md), [ilustrasi](scene14/v2/004_scene14_v2_images_19122026.md) dan [video](scene14/v2/005_scene14_v2_video_19122026.md).
+- [Scene 13](scene13/Scene13.zip) dan [Scene 14 awal](scene14/Produksi14.zip) menyediakan ilustrasi per panel dan prompt. Durasi keduanya masih berupa rancangan.
+- [Materi edit awal](awal/Alya_Edit.zip) dan [timeline sinkron](awal/Alya_Timeline.zip) berisi panel, naskah, audio dan subtitle. Untuk 42 potongan visual, ikuti urutan dalam [daftar klip](awal/klip/list) dan [timeline](awal/Timeline.csv).
+- [Skrip produksi](skrip) dan [pratinjau pemeriksaan](kontrol) disimpan terpisah dari hasil akhir.
 
-Durasi shot untuk Scene 13 dan 14 masih berupa rancangan. Instruksi musik, efek dan dialog TTS di kedua adegan adalah panduan produksi.
+## Memulihkan seluruh workspace produksi
+
+Jalankan `python pulihkan.py` dari salinan lengkap repo dengan Python 3.9 atau lebih baru. Di Windows bisa memakai `py pulihkan.py`. Skrip ini juga menjalankan penggabungan file besar. Siapkan sekitar 1,5 GB ruang kosong setelah mengunduh repo.
+
+Hasil tersedia di `hasil_workspace/`. Skrip memverifikasi 432 jalur terhadap [inventaris](inventaris.csv), termasuk salinan identik dan file perantara. Jika suatu file lokal sudah berubah, proses berhenti untuk melindungi perubahan Anda. Lihat [panduan arsip](ASET.md).
