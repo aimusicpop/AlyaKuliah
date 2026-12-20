@@ -11,8 +11,8 @@ Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa 
 | [Karakter](karakter) | Alya, Rima, Ayah dan Mas Cilok, masing-masing 12 panel |
 | [Seri awal](awal) | Animatik, storyboard, subtitle, naskah dan paket edit |
 | [Audio](audio) | Rekaman AlyaKuliah dan musik instrumental |
-| [Scene 13](scene13) | Pertemuan dengan Rima, 15 klip. Versi PDF sebelumnya di arsip |
-| [Scene 14](scene14) | Cilok disik, Rek! Versi awal dan [versi 76 shot](scene14/v2) |
+| [Scene 13](scene13) | Pertemuan dengan Rima, 15 klip dalam [1 file Markdown](scene13/Klip_Scene13_20122026.md). Versi PDF sebelumnya di arsip |
+| [Scene 14](scene14) | Cilok disik, Rek! 32 klip dalam [1 file Markdown](scene14/Klip_Scene14_20122026.md). Versi awal dan [versi 76 shot](scene14/v2) |
 | [Thumbnail](thumbnail) | Seri awal, 13, 14 dan varian kampus |
 | [Referensi](referensi) | Foto kampus |
 | [Naskah](naskah) | Dialog dan arahan produksi per adegan |
