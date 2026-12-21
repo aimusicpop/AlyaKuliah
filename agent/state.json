@@ -2,7 +2,7 @@
   "project": "Alya Kuliah Universe",
   "as_of": "2026-12-21",
   "visibility": "public",
-  "source_revision": "fb94d45014ba60b974cbb1d21474219e1178916d",
+  "source_revision": "074302942ca3b8acfb9532e5a9ed7308ad19999d",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -25,7 +25,7 @@
     "22b",
     "22c"
   ],
-  "last_draft": "Scene 21 draf lengkap dan naskah TTS Gemini/ElevenLabs siap salin; audio belum dibuat, visual ditahan.",
+  "last_draft": "Scene 21: naskah multikarakter dan alternatif POV Alya siap TTS; audio belum dibuat, visual ditahan.",
   "release_status": "unverified",
   "disclosure_policy": "Tidak ada flashback atau pengungkapan rahasia tanpa izin terpisah kreator; berikan petunjuk kecil secara bertahap.",
   "private_archive_included": false,
@@ -58,6 +58,17 @@
       "scene21/tts/002_scene21_elevenlabs_tts_21122026.md"
     ],
     "turns": 32,
+    "ending": "FSTI profile",
+    "visual_status": "held"
+  },
+  "scene21_pov_tts": {
+    "status": "scripts_ready_audio_not_generated",
+    "files": [
+      "scene21/tts/003_scene21_alya_pov_gemini_21122026.md",
+      "scene21/tts/004_scene21_alya_pov_elevenlabs_21122026.md"
+    ],
+    "words": 521,
+    "mode": "Alya single narrator",
     "ending": "FSTI profile",
     "visual_status": "held"
   }

@@ -9,7 +9,7 @@ Naskah serial dalam bahasa Indonesia dan Jawa Arekan. Nomor produksi tidak selal
 - [Cilok Disik, Rek!](003_scene14_v2_story_20122026.md)
 - [Scene 21 — Ayo, ke PMB Disik! (draf lengkap; visual ditahan)](021_scene21_story_20122026.md)
 
-Scene 21 melanjutkan langsung detik terakhir Scene 14 dan berakhir pada pengenalan profil FSTI. Kak Lia diperkenalkan; visual dan audio VO belum diproduksi. Naskah TTS siap salin: [Gemini](../scene21/tts/001_scene21_gemini_tts_21122026.md) · [ElevenLabs](../scene21/tts/002_scene21_elevenlabs_tts_21122026.md). Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
+Scene 21 melanjutkan langsung detik terakhir Scene 14 dan berakhir pada pengenalan profil FSTI. Kak Lia diperkenalkan; visual dan audio VO belum diproduksi. Naskah TTS siap salin: [Gemini](../scene21/tts/001_scene21_gemini_tts_21122026.md) · [ElevenLabs](../scene21/tts/002_scene21_elevenlabs_tts_21122026.md). Alternatif narator tunggal Alya: [Gemini](../scene21/tts/003_scene21_alya_pov_gemini_21122026.md) · [ElevenLabs](../scene21/tts/004_scene21_alya_pov_elevenlabs_21122026.md). Scene 15–20 ditahan dari penayangan; arsip lama bukan urutan tayang aktif.
 
 ## Pengembangan sementara
 
