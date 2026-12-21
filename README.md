@@ -21,7 +21,7 @@ Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa 
 
 - [Scene 21](story/021_scene21_story_20122026.md) adalah kelanjutan langsung Scene 14, tanpa lompatan waktu.
 - [Scene 22a–22c](story/README.md#pengembangan-sementara) adalah konsep sementara; Scene 15–20 ditahan dari urutan tayang.
-- [Scene 14 POV Alya — rencana landscape 16:9](scene14/alya-landscape/027_scene14_alya_landscape_progres_20122026.md) memiliki target 97 shot, sekitar 05:42. Ini rencana produksi, bukan konfirmasi bahwa gambar atau video final telah selesai.
+- [Scene 14 POV Alya · Landscape 16:9](scene14/alya-landscape/) — animatik 05:42,28, storyboard 97 shot, VO, thumbnail dan metadata YouTube.
 - [Catatan kontinuitas](story/023_scene21_22abc_kontinuitas_20122026.md) dan [status agen](agent/state.json) memuat arahan terbaru.
 
 ## Memulihkan file besar

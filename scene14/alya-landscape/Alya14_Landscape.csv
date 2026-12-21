@@ -1,0 +1,98 @@
+﻿n,start,end,seconds,frame,ref,part,cue,action
+001,00:00.00,00:03.04,3.04,0,002,01 · Selak entek!,"Rek, aku durung mari takon…","Alya mengangkat tangan, menahan Rima."
+002,00:03.04,00:06.24,3.2,76,013,01 · Selak entek!,"Rim, awakmu kok nang kene?",Dekat ke wajah Alya yang menunggu jawaban.
+003,00:06.24,00:09.96,3.72,156,001,01 · Selak entek!,"Lya, cepetan! Selak entek!",Ikuti tarikan tangan Rima ke kanan.
+004,00:09.96,00:13.36,3.4,249,003,01 · Selak entek!,Aku melok mlayu. Padahal…,"Lebarkan bidang ke antrean, tahan rahasia gerobak."
+005,00:13.36,00:16.80,3.44,334,007,02 · Jebule cilok?,Jebule…,Tahan di mata Alya selama jeda komedi.
+006,00:16.80,00:20.28,3.48,420,004,02 · Jebule cilok?,"Cilok! Astaghfirullah, Rim.",Potong ke uap dan bulatan cilok saat kata kunci.
+007,00:20.28,00:23.92,3.64,507,005,02 · Jebule cilok?,"Cilok Widya Gama, sing viral…",Rima bangga memperlihatkan gerobak.
+008,00:23.92,00:27.36,3.44,598,014,02 · Jebule cilok?,Pas aku noleh…,Alihkan perhatian dari antrean ke belakang.
+009,00:27.36,00:30.48,3.12,684,008,02 · Jebule cilok?,"Nduk, Bapakmu iki wes gak umur pitulas…","Ayah membungkuk, mengejar napas."
+010,00:30.48,00:33.76,3.28,762,009,03 · Loro-lorone,"Rima nyengir, langsung nawani Ayah.",Rima menoleh dan menyodorkan pilihan.
+011,00:33.76,00:36.80,3.04,844,010,03 · Loro-lorone,"Ayah gelem, asal gak pedes.",Tahan isyarat jempol Ayah.
+012,00:36.80,00:40.52,3.72,920,011,03 · Loro-lorone,"Kate daftar opo tuku cilok, seh?",Dua sahabat beradu pandang sambil tertawa.
+013,00:40.52,00:43.84,3.32,1013,012,03 · Loro-lorone,Jawabane puenak pol.,Rima mengangkat alis sebelum menjawab.
+014,00:43.84,00:47.32,3.48,1096,003,"04 · Sakjane, Rim…",Mumpung antreane sek dowo…,Kembali ke barisan dari arah belakang.
+015,00:47.32,00:50.60,3.28,1183,013,"04 · Sakjane, Rim…","Saiki crito, Rim. Aku ngrungokno.",Alya membuka telapak tangan. Beri jeda.
+016,00:50.60,00:53.76,3.16,1265,027,"04 · Sakjane, Rim…","Biasane, lek Rima ngomong…",Sisipan singkat Rima yang biasanya cerewet.
+017,00:53.76,00:57.20,3.44,1344,015,"04 · Sakjane, Rim…",Saiki…,Kontraskan dengan Rima yang menunduk.
+018,00:57.20,01:00.76,3.56,1430,016,"04 · Sakjane, Rim…",Kampus sing wingi iku biayane abot.,Rima mulai bicara dengan tangan di dada.
+019,01:00.76,01:04.20,3.44,1519,018,05 · Giliran Rima,"Kos, mangan… adike yo mlebu SMA.",Turunkan fokus ke tangan Rima.
+020,01:04.20,01:07.60,3.4,1605,015,05 · Giliran Rima,Adike yo mlebu SMA.,Dekat ke tatapan Rima yang menghindar.
+021,01:07.60,01:11.08,3.48,1690,017,05 · Giliran Rima,"Aku isin, Lya.",Balik ke Alya yang kehilangan kata-kata.
+022,01:11.08,01:14.52,3.44,1777,018,05 · Giliran Rima,Aku sing ngajak kok gak iso budhal?,Tahan kedua tokoh sampai akhir helaan napas.
+023,01:14.52,01:17.60,3.08,1863,019,05 · Giliran Rima,Mas Cilok wes nyeluk.,Suara penjual memecah keheningan.
+024,01:17.60,01:21.00,3.4,1940,023,05 · Giliran Rima,"Lek! Tumbas cilok, Lek!",Ikuti gerak tangan Rima ke gerobak.
+025,01:21.00,01:24.52,3.52,2025,021,06 · Lali biaya kuliah,Mosok kulo sadean ban motor?,Tahan muka datar penjual.
+026,01:24.52,01:27.64,3.12,2113,022,06 · Lali biaya kuliah,Rima pesen telung bungkus.,"Alya menutup mulut, menahan tawa."
+027,01:27.64,01:30.80,3.16,2191,029,06 · Lali biaya kuliah,Siji gak pedes gawe Ayah.,Perlihatkan tiga bungkus di meja.
+028,01:30.80,01:34.00,3.2,2270,024,06 · Lali biaya kuliah,"Sing loro, jaluk pedes…",Fokus ke sambal saat lelucon biaya kuliah.
+029,01:34.00,01:37.12,3.12,2350,025,07 · Bisnis Digital,Lek iku sambelku gak kuat!,"Tahan tawa penjual, lalu lembutkan tempo."
+030,01:37.12,01:40.20,3.08,2428,026,07 · Bisnis Digital,"Pas nunggu, Rima crito…",Kedua sahabat mendekat di depan gerobak.
+031,01:40.20,01:43.36,3.16,2505,016,07 · Bisnis Digital,"Unggul Mulia, Tahfiz, KIP Kuliah.",Rima mengingat saran mamanya.
+032,01:43.36,01:46.84,3.48,2584,027,07 · Bisnis Digital,Pas nyebut Bisnis Digital…,Dekati mata Rima yang kembali cerah.
+033,01:46.84,01:50.28,3.44,2671,028,07 · Bisnis Digital,"Nah, iki Rima sing tak kenal.",Alya ikut tersenyum lega.
+034,01:50.28,01:53.48,3.2,2757,029,08 · Takon-takon sik,Ciloke njaluk diviralno pisan.,Penjual memamerkan dagangannya.
+035,01:53.48,01:56.60,3.12,2837,030,08 · Takon-takon sik,"Mau ke mana, Mbak?",Penjual mencondongkan tubuh.
+036,01:56.60,01:59.80,3.2,2915,031,08 · Takon-takon sik,Rima nunjuk kantor PMB.,Ikuti arah telunjuk menuju gedung.
+037,01:59.80,02:03.44,3.64,2995,032,08 · Takon-takon sik,"Anuuu… takon-takon sik, Mas.",Rima menjawab ragu. Sisakan tawa kecil.
+038,02:03.44,02:07.16,3.72,3086,033,09 · Doa Mas Cilok,Sepuluh tahunan dodolan nang kono.,Penjual mengingat pelanggan lama.
+039,02:07.16,02:10.40,3.24,3179,034,09 · Doa Mas Cilok,Akeh langganane sing wes lulus.,"Kenangan pelanggan lain, tanpa Alya dan Rima."
+040,02:10.40,02:14.00,3.6,3260,036,09 · Doa Mas Cilok,"Tak enteni sampek wisuda, yo, Mbak!",Lihat lambaian dari belakang dua sahabat.
+041,02:14.00,02:17.60,3.6,3350,037,09 · Doa Mas Cilok,"Daftar ae durung, Rek…",Tahan langkah saat Alya mendengar doa.
+042,02:17.60,02:21.48,3.88,3440,049,09 · Doa Mas Cilok,Wes ono sing ngenteni aku wisuda.,Dekat ke senyum kecil Alya di taman.
+043,02:21.48,02:24.76,3.28,3537,038,10 · Saiki gantian,"Lungguh nang taman, ngentekno cilok.",Kenalkan bangku dan posisi keduanya.
+044,02:24.76,02:28.24,3.48,3619,039,10 · Saiki gantian,Petugas PMB mbok tawani cilok?,Alya menggoda sambil memegang tusuk.
+045,02:28.24,02:32.16,3.92,3706,040,10 · Saiki gantian,"Networking, Beb!",Tahan tawa Rima hingga napasnya reda.
+046,02:32.16,02:35.24,3.08,3804,051,10 · Saiki gantian,"Saiki gantian, Lya.",Rima memutar badan menghadap Alya.
+047,02:35.24,02:38.88,3.64,3881,041,10 · Saiki gantian,Kok teko karo Ayah?,Ikuti tatapan Alya ke bangku Ayah.
+048,02:38.88,02:42.32,3.44,3972,042,11 · Lawang sing tak banting,"Panjang ceritane, Rim…",Turunkan pandangan Alya sebelum kilas balik.
+049,02:42.32,02:45.96,3.64,4058,036,11 · Lawang sing tak banting,Wingi aku padu karo Ayah.,Lihat lambaian dari belakang dua sahabat.
+050,02:45.96,02:49.96,4.0,4149,043,11 · Lawang sing tak banting,Aku mbengok. Lawange tak banting.,Potong ke pintu kamar pada aksen suara.
+051,02:49.96,02:53.84,3.88,4249,044,11 · Lawang sing tak banting,Sing sek kebayang… Ayah mung meneng.,Diam pada Ayah dan brosur di tangannya.
+052,02:53.84,02:57.84,4.0,4346,046,12 · Kenangan kantin,"Aku isin ngakoni, Rek.",Kembali ke taman lewat wajah Alya.
+053,02:57.84,03:01.60,3.76,4446,050,12 · Kenangan kantin,Umur wolulas… wedi gak duwe konco.,"Lebarkan bidang, beri ruang sepi di sekitar mereka."
+054,03:01.60,03:05.28,3.68,4540,047,12 · Kenangan kantin,"Nang kantin, Rima sing nomboki.",Kilas balik hangat ke kantin sekolah.
+055,03:05.28,03:09.28,4.0,4632,048,12 · Kenangan kantin,"Utangmu sek tak catet, lho!",Rima mengacungkan telunjuk sambil tersenyum.
+056,03:09.28,03:13.00,3.72,4732,049,13 · Wedi dewean,Aku ngguyu.,Tahan senyum yang perlahan memudar.
+057,03:13.00,03:16.60,3.6,4825,050,13 · Wedi dewean,Bayangno sesuk mlebu kelas…,Bangku taman menjadi pengantar bayangan berpisah.
+058,03:16.60,03:20.32,3.72,4915,042,13 · Wedi dewean,Kursi sebelah… gak ono Rima.,"Dekati wajah Alya, sisakan ruang kosong di kanan."
+059,03:20.32,03:24.24,3.92,5008,051,13 · Wedi dewean,Lek aku gak kuliah nang kono…,Balik ke Rima yang bertanya dengan lembut.
+060,03:24.24,03:27.96,3.72,5106,043,13 · Wedi dewean,Awakmu sek pengin nang kono?,Potong ke pintu kamar pada aksen suara.
+061,03:27.96,03:31.80,3.84,5199,052,13 · Wedi dewean,"Gak ngerti, Rek. Kayake… enggak.",Tahan jeda sebelum Alya mengakui jawabannya.
+062,03:31.80,03:35.80,4.0,5295,053,14 · Beda dalan,"Sepatu ae beda ukuran, Lya.",Turunkan pandangan ke dua pasang sepatu.
+063,03:35.80,03:39.04,3.24,5395,054,14 · Beda dalan,Mosok masa depan kudu podo?,Kembali ke dua wajah yang saling mengerti.
+064,03:39.04,03:42.88,3.84,5476,050,14 · Beda dalan,Tetep berkembang senajan gak bareng.,Tahan bidang lebar di bawah pohon.
+065,03:42.88,03:46.40,3.52,5572,055,14 · Beda dalan,"Krungu iku, aku kelingan Ayah.",Alya menyentuh dada. Suasana beralih malam.
+066,03:46.40,03:50.16,3.76,5660,056,14 · Beda dalan,Jam siji luwih telulikur…,Perlihatkan lampu meja dan Ayah tertidur.
+067,03:50.16,03:53.28,3.12,5754,048,14 · Beda dalan,Ayah keturon nang meja makan.,Rima mengacungkan telunjuk sambil tersenyum.
+068,03:53.28,03:56.68,3.4,5832,057,14 · Beda dalan,Nang sebelah tangane ono buku ijo.,Arahkan perhatian ke sampul buku.
+069,03:56.68,04:00.32,3.64,5917,058,15 · Buku ijo,Rencana Kuliah Alya.,Buka halaman catatan tanpa teks terbaca.
+070,04:00.32,04:03.72,3.4,6008,057,15 · Buku ijo,"Biaya, laptop, tabungan…",Sisipkan detail tepi buku di bawah cahaya lampu.
+071,04:03.72,04:07.56,3.84,6093,058,15 · Buku ijo,Kurang. Usahakan lagi.,Dekati koin dan kalkulator. Tahan dalam hening.
+072,04:07.56,04:11.04,3.48,6189,059,15 · Buku ijo,Nang halaman terakhir…,Ikuti pandangan Alya ke halaman.
+073,04:11.04,04:15.00,3.96,6276,056,15 · Buku ijo,Biarkan dia memilih sendiri.,Kembali ke Ayah yang tidak tahu Alya membaca.
+074,04:15.00,04:19.00,4.0,6375,060,15 · Buku ijo,Tugas kita memastikan dia punya pilihan.,"Tahan Alya di samping Ayah, tanpa efek tambahan."
+075,04:19.00,04:22.36,3.36,6475,051,15 · Buku ijo,Dheweke punya pilihan…,Balik ke Rima yang bertanya dengan lembut.
+076,04:22.36,04:26.28,3.92,6559,061,16 · Pilihanku,Dadi awakmu mrene mergo Ayah?,Kembali ke taman melalui pertanyaan Rima.
+077,04:26.28,04:30.12,3.84,6657,044,16 · Pilihanku,Awale… iyo.,Diam pada Ayah dan brosur di tangannya.
+078,04:30.12,04:33.64,3.52,6753,062,16 · Pilihanku,Awale iyo. Saiki aku dewe sing penasaran.,Alya menatap brosur atas kemauannya sendiri.
+079,04:33.64,04:37.48,3.84,6841,063,16 · Pilihanku,Informatika karo Sistem dan Teknologi Informasi…,Bayangkan Alya mencoba program di laptop.
+080,04:37.48,04:41.12,3.64,6937,054,16 · Pilihanku,Bedane opo?,Kembali ke dua wajah yang saling mengerti.
+081,04:41.12,04:44.84,3.72,7028,064,16 · Pilihanku,Aku pengin gawe sistem stok…,Pindah ke toko Ibu dan kardus persediaan.
+082,04:44.84,04:48.12,3.28,7121,065,17 · Kolaborasi,Durung mari aku nerangno…,Rima mendekat dan memperlihatkan ponsel.
+083,04:48.12,04:51.44,3.32,7203,066,17 · Kolaborasi,"Pemasarane aku, Lya! Kolaborasi, Beb!",Pertemukan telapak tangan saat kata kolaborasi.
+084,04:51.44,04:55.12,3.68,7286,067,17 · Kolaborasi,Durung daftar wes ngajak bisnis!,Alya tergelak lalu menarik napas.
+085,04:55.12,04:58.60,3.48,7378,068,17 · Kolaborasi,Takon biaya karo beasiswa disik.,Alya menunjuk gedung yang akan dituju.
+086,04:58.60,05:02.00,3.4,7465,069,18 · Janji bestie,Akhire awake dewe janji.,Rima menatap Alya dengan sungguh-sungguh.
+087,05:02.00,05:05.68,3.68,7550,070,18 · Janji bestie,"Beda jurusan, beda kampus pisan…",Tautkan kelingking di antara mereka.
+088,05:05.68,05:09.28,3.6,7642,054,18 · Janji bestie,"Tapi lek iso, yo sak fakultas.",Tahan kedekatan dua sahabat.
+089,05:09.28,05:12.60,3.32,7732,045,18 · Janji bestie,Rima kok nangis?,Ambil reaksi Rima sebelum lelucon terungkap.
+090,05:12.60,05:15.96,3.36,7815,071,18 · Janji bestie,"Ciloke puwedes pol, Rek!",Potong tepat saat keluhan pedas meledak.
+091,05:15.96,05:19.52,3.56,7899,072,18 · Janji bestie,Rimaaa… rusak suasanane!,Alya tertawa sampai matanya terpejam.
+092,05:19.52,05:23.40,3.88,7988,073,19 · Kecoplosan,Durung sempet aku ngomong ngelak…,Ayah datang membawa dua botol.
+093,05:23.40,05:27.16,3.76,8085,074,19 · Kecoplosan,Ayah wes nyiapno banyu loro.,Fokus ke botol yang berpindah tangan.
+094,05:27.16,05:30.92,3.76,8179,075,19 · Kecoplosan,Ayo nang PMB. Mamane Rima nitip…,Ayah bicara santai. Putus musik pada titipan.
+095,05:30.92,05:34.80,3.88,8273,074,19 · Kecoplosan,Aku karo Rima langsung mandheg ngombe.,Tahan botol di tengah gerakan.
+096,05:34.80,05:38.60,3.8,8370,017,19 · Kecoplosan,"Sek, Yah… kok Ayah kenal Mamane Rima?","Dekat ke mata Alya, tunggu jawabannya."
+097,05:38.60,05:42.28,3.68,8465,076,19 · Kecoplosan,Ayah garuk-garuk sirah. Waduh… keceplosan.,"Tahan senyum kikuk Ayah, lalu potong ke hitam."
