@@ -2,7 +2,7 @@
   "project": "Alya Kuliah Universe",
   "as_of": "2026-12-21",
   "visibility": "public",
-  "source_revision": "074302942ca3b8acfb9532e5a9ed7308ad19999d",
+  "source_revision": "f2afa03db84b5123d97432743255ae7bba688a9c",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -25,7 +25,7 @@
     "22b",
     "22c"
   ],
-  "last_draft": "Scene 21: naskah multikarakter dan alternatif POV Alya siap TTS; audio belum dibuat, visual ditahan.",
+  "last_draft": "Scene 21: alternatif POV Alya direvisi untuk dialog natural Arekan; audio belum dibuat, visual ditahan.",
   "release_status": "unverified",
   "disclosure_policy": "Tidak ada flashback atau pengungkapan rahasia tanpa izin terpisah kreator; berikan petunjuk kecil secara bertahap.",
   "private_archive_included": false,
@@ -67,9 +67,10 @@
       "scene21/tts/003_scene21_alya_pov_gemini_21122026.md",
       "scene21/tts/004_scene21_alya_pov_elevenlabs_21122026.md"
     ],
-    "words": 521,
+    "words": 500,
     "mode": "Alya single narrator",
     "ending": "FSTI profile",
-    "visual_status": "held"
+    "visual_status": "held",
+    "revision": "natural Arekan"
   }
 }

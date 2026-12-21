@@ -1,6 +1,6 @@
 # Scene 21 — Ayo, ke PMB Disik! | POV Alya — Gemini 3.8 TTS
 
-Draf alternatif narator tunggal, 21 Desember 2026. Bukan pengganti naskah multikarakter. Sumber: [Scene 21](../../story/021_scene21_story_20122026.md). Tidak ada pengungkapan rahasia. Visual ditahan. Profil FSTI merupakan narasi umum, perlu validasi resmi sebelum produksi. Target awal sekitar 3–4 menit tergantung tempo dan tawa; belum diukur dari audio.
+Draf alternatif narator tunggal, revisi dialog Arekan natural, 21 Desember 2026. Bukan pengganti naskah multikarakter. Sumber: [Scene 21](../../story/021_scene21_story_20122026.md). Tidak ada pengungkapan rahasia. Visual ditahan. Profil FSTI merupakan narasi umum, perlu validasi resmi sebelum produksi. Target awal sekitar 3–4 menit tergantung tempo dan tawa; belum diukur dari audio.
 
 Masukkan Voice Style ke pengaturan style (bukan transcript); gunakan tag vokal inline yang tercantum. Per bagian dapat mengatur style tersendiri.
 
@@ -9,7 +9,7 @@ Masukkan Voice Style ke pengaturan style (bukan transcript); gunakan tag vokal i
 ```text
 Use the same established Alya voice and voice ID from earlier episodes. An expressive 18-year-old Indonesian girl from Malang, with an authentic medhok East Javanese Arekan accent and natural Indonesian-Javanese code-switching. Intimate, conversational, like a real voice note to a best friend, not a formal narrator.
 
-One voice only. When quoting Rima, Ayah or Kak Lia, subtly vary Alya's rhythm, pitch and attitude without switching identity or creating separate voices. Ayah's quoted words may be a little lower, Rima's brighter, Kak Lia's more polite and clear. Keep the acting believable, warm, spontaneous and nuanced. Use purposeful micro-pauses, imperfect conversational rhythms, occasional authentic chuckles, and natural breathing. Avoid excessive laughter, repeated falling cadences, exaggerated accent, artificial breath after every sentence, and commercial-announcer delivery.
+One voice only. When quoting Rima, Ayah or Kak Lia, subtly vary Alya's rhythm, pitch and attitude without switching identity or creating separate voices. Ayah's quoted words may be a little lower, Rima's brighter, Kak Lia's more polite and clear. Keep the acting believable, warm, spontaneous and nuanced. Use purposeful micro-pauses, imperfect conversational rhythms, occasional authentic chuckles, and natural breathing. Let Arekan particles (lho, to, lha, rek, se, yo, ngunu, hmm, he'em, wes) flow naturally as real conversational cues, without overemphasis. Avoid a sales pitch; the faculty introduction should feel like Alya discovering something, not reading a brochure. Avoid excessive laughter, repeated falling cadences, exaggerated accent, artificial breath after every sentence, and commercial-announcer delivery.
 
 Arc: playful suspicion, flustered comedy, genuine embarrassment about choosing a major, reassurance, discovery, then a modest cinematic uplifting finish. Do not imply any answer to the mystery. Pronounce Ef Es Te I and Si-Ti naturally, preserve local dialect. Speak only the supplied text. No sound effects or music inside the voice stem.
 ```
@@ -17,75 +17,65 @@ Arc: playful suspicion, flustered comedy, genuine embarrassment about choosing a
 ## Naskah utuh — siap copy
 
 ```text
-<short pause> Rek… aku karo Rima langsung saling delok. Lho, kok Ayah ngerti Mamane Rima?
+<short pause> Rek… sek, sek. Aku kok rodok gak mudeng, yo? Lha, Ayah kok ngerti Mamane Rima, to? Aku karo Rima cuma iso saling delok.
 
-Wong mau Ayah sing keceplosan dewe, lho! Pas tak takoni maneh… malah ndelok langit.
+<short pause> Pas tak takoni maneh, Ayah malah, “Eee… lha… iku… eh, kok panas, yo, saiki?”
 
-<short pause> “Eee… lha… iku… Wah, kok tambah panas, yo?”
+Halah, Yah! Takon opo, jawab opo. Hihihi…
 
-Lhooo! Aku takon soal Mamane Rima, kok jawabane ramalan cuaca?!
+Durung sempet Rima nyaut, Ayah wes ngomong, “Eh! Ayo, kita ke PMB dulu aja!”
 
-Durung sempet Rima takon maneh, Ayah langsung ngomong, “Eh! Ayo, kita ke PMB dulu aja!”
+<chuckle> Terus aku karo Rima didorong punggung e. Alon-alon, sih. Tapi lho, koyok arek loro iki gak gelem mlebu kelas, ngunu!
 
-<laugh> Terus tangane Ayah nang punggungku karo Rima. Didorong pelan-pelan, rek. Koyok nggiring arek loro sing gak gelem mlebu kelas.
+<whispers> Aku bisik-bisik nang Rima, “Rim… Ayahku nyelimur, lho.” Rima njawab, “He'em. Ketok banget.”
 
-<whispers> Aku bisik-bisik nang Rima, “Rim… Ayahku nyelimur.” Rima njawab, “Iyo, ketok banget.”
+<gasp> Eh, Ayah noleh! Rima langsung, “Gak onok, Om!” Aku yo melu, “Gak onok, Yah!”
 
-<gasp> Eh, Ayah krungu! Awake dewe langsung kompak, “Gak onok!”
+<short pause> Hmm… onok opo se, sakjane? Yo wes, mengko ae.
 
-<short pause> Hmm… kok aku tambah curiga, yo?
-
-Pas mlebu kantor PMB, awake dewe disambut mbak-mbak sing ramah pol. Mesem terus areke.
+Pas mlebu PMB, langsung disambut mbak-mbak. Ramah pol, rek. Mesem ngunu, lho.
 
 “Assalamualaikum, selamat pagi! Saya Amelia, ada yang bisa dibantu?”
 
-<short pause> Ayah njawab salam. Terus ndelok aku, nyengir… “Lho, Alya, kok sama namanya? Hehe…”
+<short pause> Ayah njawab salam, terus ndelok aku karo nyengir. “Lho, Alya, kok sama namanya? Hehe…”
 
-<giggle> Lho, beda, Yah! Aku Alya, Mbak e Amelia!
+<giggle> Lha, bedo, Yah! Alya karo Amelia, lho! Rima malah nyeletuk, “Yo meh podo, Lya!”
 
-Rima malah nimbrung, “Yo meh podo, Lya! Ojo-ojoo… Mbak e Alya versi wisuda!”
+<laugh> Hahaha… wes, kabeh ngguyu. Mbak e pisan. Terus Mbak e ngomong, “Panggil Kak Lia aja, ya. Monggo, silakan duduk.”
 
-<laugh> Wes, kabeh ngguyu. Mbak e yo melu ngguyu. Terus bilang, “Panggil Kak Lia aja, ya. Monggo, silakan duduk.”
-
-<breath> Nah… pas wes lungguh, aku mbukak brosur FSTI sing digowo Ayah. Jujur ae, rek, aku sek gak ngerti bedane.
+<breath> Pas aku wes lungguh… tak bukak brosure Ayah. Duh… iki lho, rek, sing nggawe aku bingung.
 
 <short pause> “Oh iya, Mbak e… ini lho… ehmm… saya mau nanya… apa bedanya Informatika karo… opo iki? Si-Ti? Sistem dan Teknologi Informasi? Maaf, Mbak… ndak paham. Hehehe… bingung…”
 
-Rima yo gak gelem kalah. “Aku pisan, Kak! Kalau Bisnis Digital iku belajare dodolan online tok, ta? Opo piye?”
+Rima yo melu takon. “Lha, kalau Bisnis Digital, Kak? Iku belajare dodolan online tok, ta? Opo piye?”
 
-<chuckle> Ayah langsung nyaut. “Nah, iki lho, Mbak. Arek loro iki pengen kuliah, tapi sek bingung milih jurusan.”
+<chuckle> Ayah langsung nimbrung, “Nah, iki lho, Mbak. Arek loro iki pengen kuliah, tapi sek bingung milih jurusan.”
 
-<short pause> Tak kiro aku bakal isin. Tapi Kak Lia gak ngguyu mergo pertanyaanku. Malah ngomong kalau bingung iku wajar. Apik kok kalau calon mahasiswa gelem takon langsung…
+<short pause> Aku rodok isin, se. Mosok wes arep kuliah, tapi jeneng jurusan ae sek gak mudeng?
 
-“Biar nanti memilih jurusan bukan cuma karena ikut teman.”
+Tapi Kak Lia malah mesem. “Nggak apa-apa. Justru bagus kalian tanya sekarang. Biar nanti milih jurusan nggak cuma karena ikut teman, ya.”
 
-<giggle> Lho, kok koyok nyindir aku karo Rima, yo? Awake dewe langsung saling delok.
+<giggle> Lho… kok pas ngunu, yo? Aku karo Rima langsung saling delok. Ayah wes mesem-mesem ae. “Krungu iku, Nduk?”
 
-Ayah mesem, “Nah! Krungu iku, Nduk?”
+Iyo, Yah… iyo!
 
-Iyo, Yah! Ayah iki, lhoooo!
+<short pause> Terus Kak Lia njupuk tablet. “Coba, lihat dulu profil fakultasnya, ya.” Nah, iki lho, rek. Ef Es Te I Universitas Widya Gama Malang.
 
-Terus Kak Lia njupuk tablet. Dheweke ngajak awake dewe ndelok profil Ef Es Te I… Fakultas Sains dan Teknologi Informasi, Universitas Widya Gama Malang.
+Oalah… ternyata onok telung prodi, to? Informatika, Bisnis Digital, karo Sistem dan Teknologi Informasi.
 
-<short pause> Ono telung pilihan, rek. Informatika, Bisnis Digital, lan Sistem dan Teknologi Informasi.
+Informatika iku, misale, gawe aplikasi, ngoding, sinau AI, ngunu. Lha, lek aku seneng ngoprek komputer… hmm, menarik pisan, yo?
 
-Pas dijelasno pelan-pelan… aku mulai ngerti. Ternyata teknologi iku gak cuma soal komputer.
+Terus Bisnis Digital. Rima langsung, “He, Lya! Iki lho!” Ternyata gak mung dodolan online. Sinau bisnis, marketing digital, terus piye carane teknologi iso nggawe usaha berkembang. Oalah… ngunu, to!
 
-Informatika. Lek aku seneng ngoding, nggawe aplikasi, sinau kecerdasan buatan, lan mecahno masalah lewat komputasi… iki salah siji pilihan sing menarik gawe aku.
+<short pause> Nah, lek Sistem dan Teknologi Informasi… aku langsung kepikiran dagangane Ibu. Kan Ibu kadang bingung stok barang e. Lek kabeh data karo alur dagangane iso diatur lewat sistem, gak perlu ribet ngitung maneh, to?
 
-Terus Bisnis Digital. Iki sing nggawe Rima tambah semangat! Ternyata gak cuma dodolan online, rek. Ono bisnis, kewirausahaan, pemasaran digital, lan carane teknologi iso bantu ngembangno usaha.
+<breath> Hmm… saiki rodok kebayang aku. Podho-podho teknologi, tapi sing disinauni lan tujuan e iso bedo.
 
-<short pause> Lan Sistem dan Teknologi Informasi. Nah, iki aku dadi kepikiran dagangane Ibu. Piye lek data, stok barang, lan proses dagangan iso nyambung lewat sistem sing apik? Kan iso luwih gampang, yo?
+<short pause> Wingi aku mikir… pokoke kuliah karo Rima. Wes, titik. Lha, lek Rima seneng jurusan liyane… opo aku kudu meksa melu?
 
-<breath> Saiki aku ngerti gambaran bedane. Ana sing fokus ngembangno teknologi. Ana sing fokus nggunakake teknologi gawe bisnis. Ana sing fokus ngubungno teknologi karo kebutuhan manusia lan organisasi.
+<short pause> Aku durung mutusno, rek. Tapi saiki… aku pengen ngerti opo sing cocok gawe aku dewe. Rima yo ngunu.
 
-<short pause> Wingi aku mikir… sing penting kuliah karo bestie. Saiki aku pengen ngerti, jurusan opo sing cocok karo aku.
-
-Telung pilihan. Beda fokus. Lan aku pengen kenal siji-siji, sakdurunge nggawe keputusan.
-
-<long pause> Ef Es Te I, Universitas Widya Gama Malang.
-
-<short pause> Temukan pilihanmu. Wujudkan potensimu.
+<long pause> Telung pilihan. Tak kenali siji-siji disik, yo. Ef Es Te I… Universitas Widya Gama Malang.
 ```
 
 ## Peta bagian untuk rekaman/mixing
