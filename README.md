@@ -17,6 +17,10 @@ Serial Alya dan Rima di Universitas Widya Gama Malang. Bahan produksi berbahasa 
 | [Referensi](referensi) | Foto kampus |
 | [Naskah](naskah) | Dialog dan arahan produksi per adegan |
 
+## Metadata publikasi YouTube
+
+- [Episode 14 dan Episode 21 — judul, deskripsi, hashtags, tags, dan komentar tersemat](youtube/001_episode14_21_metadata_22122026.md).
+
 ## Pembaruan produksi dan kontinuitas
 
 - [Scene 21](story/021_scene21_story_20122026.md) adalah kelanjutan langsung Scene 14, tanpa lompatan waktu.
