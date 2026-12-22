@@ -26,7 +26,7 @@ Sementara itu… urusane Ayah karo Mamane Rima kok sek bikin penasaran, yo? 👀
 
 Nonton sampai akhir, Rek. Terus cerito nang komentar: awakmu tim kuliah bareng bestie, opo milih jurusan sesuai passion?
 
-🎬 Episode sebelumnya — Cilok Disik, Rek!
+🎬 Episode 14 — Cilok Disik, Rek!
 https://youtu.be/ngG_O9k1PhQ
 
 🎬 Episode 13 — Lho, Kok Kowe?!
