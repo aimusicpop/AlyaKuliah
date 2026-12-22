@@ -10,6 +10,10 @@ Gunakan [versi 011](landscape/011/) untuk menyunting Scene 21A–21F. Durasi VO 
 
 MP4 disimpan terpisah di luar repo. Paket 011 memuat gambar diam dan VO asli tanpa musik, efek tambahan, atau teks tertanam.
 
+## Metadata YouTube
+
+- [Judul, deskripsi, hashtags, tags dan komentar tersemat](012_scene21_ayo_ke_pmb_youtube_metadata_22122026.md)
+
 ## Bahan dan riwayat
 
 - [Naskah dan panduan suara](tts/) · 006 untuk B–F, 007 untuk gaya suara, 008 untuk pembuka A.
