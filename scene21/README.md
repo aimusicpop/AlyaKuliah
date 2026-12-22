@@ -21,3 +21,10 @@ MP4 disimpan terpisah di luar repo. Paket 011 memuat gambar diam dan VO asli tan
 - [009](landscape/009/) · Rancangan awal 117 gambar.
 - [010](landscape/010/) · Revisi pembuka 52 gambar dan pratinjau sebelum sinkronisasi.
 - [011](landscape/011/) · Storyboard bersuara. Penutup 21F mengikuti rekaman. Hubungan Ayah dan Mama Rima masih dirahasiakan.
+
+
+## Galeri JPG
+
+[156 gambar versi 011](landscape/011/README.md) · [Folder Frames](landscape/011/Frames/) · [009](landscape/009/) · [010](landscape/010/21A/)
+
+[Thumbnail dan alternatif deskripsi YouTube](youtube/)
