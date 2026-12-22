@@ -1,8 +1,8 @@
 {
   "project": "Alya Kuliah Universe",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "visibility": "public",
-  "source_revision": "f2afa03db84b5123d97432743255ae7bba688a9c",
+  "source_revision": "aff37a128ea29fa5fb9d84fbee2a462b04852c14",
   "story_order": [
     "story/001_seri_awal_story_20122026.md",
     "story/002_scene13_story_20122026.md",
@@ -25,7 +25,7 @@
     "22b",
     "22c"
   ],
-  "last_draft": "Scene 21: alternatif POV Alya direvisi untuk dialog natural Arekan; audio belum dibuat, visual ditahan.",
+  "last_draft": "Scene 21: naskah POV Alya siap TTS dan rencana storyboard landscape 16:9 tersimpan; audio dan visual belum diproduksi.",
   "release_status": "unverified",
   "disclosure_policy": "Tidak ada flashback atau pengungkapan rahasia tanpa izin terpisah kreator; berikan petunjuk kecil secara bertahap.",
   "private_archive_included": false,
@@ -72,5 +72,14 @@
     "ending": "FSTI profile",
     "visual_status": "held",
     "revision": "natural Arekan"
+  },
+  "scene21_landscape": {
+    "status": "plan_only_visual_held",
+    "file": "scene21/landscape/005_scene21_storyboard_landscape_plan_22122026.md",
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "shot_duration_seconds": "3-4",
+    "estimated_shots": "45-80",
+    "reference": "scene14/alya-landscape/README.md"
   }
 }
