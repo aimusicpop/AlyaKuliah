@@ -8,3 +8,5 @@
 6. Saat memperbarui, periksa konflik, catat perubahan status dan titik sambung di JSON, lalu verifikasi semua jalur. Jangan mengubah usulan menjadi keputusan tanpa arahan kreator. Untuk revisi landscape lihat [rencana Scene 14](../scene14/alya-landscape/027_scene14_alya_landscape_progres_20122026.md).
 
 Lihat [panduan aset](../ASET.md) untuk pemulihan materi produksi. Untuk memeriksa berkas panduan dari akar repo jalankan `sha256sum -c agent/SHA256SUMS`. Buat ulang daftar checksum setelah menyunting panduan.
+
+Untuk Scene 21, gunakan [paket sinkron 011](../scene21/README.md) dan timeline berdasarkan rekaman asli. MP4 tetap di luar repo.

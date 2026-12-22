@@ -42,3 +42,7 @@ Hasilnya adalah video `awal/Alya_Sinkron.mp4`, PDF dan HTML Scene 13, dua revisi
 Jalankan `python pulihkan.py` dari salinan lengkap repo dengan Python 3.9 atau lebih baru. Di Windows bisa memakai `py pulihkan.py`. Skrip ini juga menjalankan penggabungan file besar. Siapkan sekitar 1,5 GB ruang kosong setelah mengunduh repo.
 
 Hasil tersedia di `hasil_workspace/`. Skrip memverifikasi 432 jalur terhadap [inventaris](inventaris.csv), termasuk salinan identik dan file perantara. Jika suatu file lokal sudah berubah, proses berhenti untuk melindungi perubahan Anda. Lihat [panduan arsip](ASET.md).
+
+## Scene 21
+
+[Storyboard dan VO A–F](scene21/README.md) · Versi 011, 156 potongan visual, 08:45,07.

@@ -74,12 +74,15 @@
     "revision": "natural Arekan"
   },
   "scene21_landscape": {
-    "status": "plan_only_visual_held",
-    "file": "scene21/landscape/005_scene21_storyboard_landscape_plan_22122026.md",
+    "status": "storyboard_synced",
+    "version": "011",
+    "file": "scene21/README.md",
+    "timeline": "scene21/landscape/011/Timeline.csv",
+    "shots": 156,
+    "resolution": "1280x720",
     "aspect_ratio": "16:9",
-    "resolution": "1920x1080",
-    "shot_duration_seconds": "3-4",
-    "estimated_shots": "45-80",
-    "reference": "scene14/alya-landscape/README.md"
+    "fps": 25,
+    "audio_seconds": 525.07,
+    "mp4_in_repo": false
   }
 }
