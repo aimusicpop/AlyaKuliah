@@ -84,5 +84,14 @@
     "fps": 25,
     "audio_seconds": 525.07,
     "mp4_in_repo": false
+  },
+  "shared_universe": {
+    "as_of": "2026-12-24",
+    "canon": "https://github.com/sistekinuwg/micro-drama-fsti-uwg/blob/main/universe/README.md",
+    "public_pointer": "universe/README.md",
+    "timeline_mode": "single_global",
+    "anchor": "Scene14/H0",
+    "production_status_unchanged": true,
+    "private_archive_included": false
   }
 }
